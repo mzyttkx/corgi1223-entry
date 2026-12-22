@@ -179,15 +179,15 @@ for (let y = 452; y < 800; y++)
     const dy = y - 452;
     if (dx * dx + dy * dy > 340 * 340) continue;
     const ex = x - 512;
-    const ey = y - 1080;
+    const ey = y - 950;
     if (ex * ex + ey * ey < 560 * 560)
-      setPx(x, y, mix(C.earth, C.earthDeep, clamp((y - 560) / 240, 0, 1)));
+      setPx(x, y, mix(C.earth, C.earthDeep, clamp((y - 480) / 300, 0, 1)));
   }
 for (const [x, y, rx, ry] of [
-  [360, 640, 110, 42], [560, 700, 140, 48], [700, 620, 86, 34], [452, 756, 120, 36],
+  [330, 560, 110, 42], [700, 540, 96, 36], [560, 640, 140, 48], [452, 720, 120, 36],
 ] as Array<[number, number, number, number]>) ellipse(x, y, rx, ry, C.land, 0.9);
 for (const [x, y, rx, ry] of [
-  [330, 600, 130, 26], [580, 652, 170, 30], [720, 580, 100, 22], [470, 724, 150, 26], [640, 764, 130, 24],
+  [300, 516, 130, 26], [720, 500, 110, 22], [580, 612, 170, 30], [470, 692, 150, 26], [640, 740, 130, 24],
 ] as Array<[number, number, number, number]>) ellipse(x, y, rx, ry, C.cloud, 0.85);
 arc(512, 452, 340, 340, Math.PI * 0.72, Math.PI * 1.28, 10, C.cloud, 0.35); // glass sheen
 for (let i = 0; i < 12; i++) {
@@ -255,12 +255,12 @@ line(802, 488, 918, 392, 11, C.corgiDark); // chopstick one
 line(818, 508, 936, 448, 11, C.corgiDark); // chopstick two
 
 // Head inside the bubble helmet: ears up, eyes shut with joy.
-polygon([[428, 330], [452, 196], [534, 292]], C.ink);
-polygon([[440, 316], [458, 222], [520, 292]], C.corgi);
-polygon([[462, 300], [470, 248], [502, 288]], C.pink);
-polygon([[652, 330], [628, 196], [546, 292]], C.ink);
-polygon([[640, 316], [622, 222], [560, 292]], C.corgi);
-polygon([[618, 300], [610, 248], [578, 288]], C.pink);
+polygon([[412, 344], [438, 176], [540, 290]], C.ink);
+polygon([[426, 328], [446, 204], [524, 290]], C.corgi);
+polygon([[450, 308], [460, 238], [502, 288]], C.pink);
+polygon([[668, 344], [642, 176], [540, 290]], C.ink);
+polygon([[654, 328], [634, 204], [556, 290]], C.corgi);
+polygon([[630, 308], [620, 238], [578, 288]], C.pink);
 outlinedEllipse(540, 392, 152, 136, C.corgi, 8);
 ellipse(540, 446, 104, 82, C.cream);
 ellipse(540, 330, 62, 40, C.cream); // forehead blaze
